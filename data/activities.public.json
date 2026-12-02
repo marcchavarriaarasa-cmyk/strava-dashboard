@@ -1,5 +1,27 @@
 [
   {
+    "name": "Evening workout 🏋️",
+    "sport_type": "WeightTraining",
+    "date": "2026-12-02",
+    "distance": 0,
+    "moving_time": 5357,
+    "elapsed_time": 5357,
+    "total_elevation_gain": 0,
+    "relative_effort": null
+  },
+  {
+    "name": "Entrenament post trobarme malament durant una setmana",
+    "sport_type": "Run",
+    "date": "2026-12-01",
+    "distance": 5013.6,
+    "moving_time": 1619,
+    "elapsed_time": 1692,
+    "total_elevation_gain": 16.9,
+    "relative_effort": 52.0,
+    "gear_name": "HOKA Bondi 9",
+    "gear_type": "Zapatillas"
+  },
+  {
     "name": "Pecho y tríceps | Hipertrofia progresiva",
     "sport_type": "WeightTraining",
     "date": "2026-11-26",
