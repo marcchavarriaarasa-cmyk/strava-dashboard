@@ -1,6 +1,14 @@
 RESUMEN DE ENTRENAMIENTOS RECIENTES (Contexto para IA)
 ====================================================
 
+Fecha: 2026-12-10
+Actividad: Cames (WeightTraining)
+Distancia: 0.0 km
+Tiempo en movimiento: 65.33 min
+Velocidad media: 0.0 km/h
+Desnivel positivo: 0 m
+Frecuencia cardíaca media: Null bpm
+------------------------------
 Fecha: 2026-12-09
 Actividad: Pecho y tríceps | Hipertrofia progresiva (WeightTraining)
 Distancia: 0.0 km
@@ -391,13 +399,5 @@ Distancia: 17.27 km
 Tiempo en movimiento: 44.4 min
 Velocidad media: 23.34 km/h
 Desnivel positivo: 32.6 m
-Frecuencia cardíaca media: Null bpm
-------------------------------
-Fecha: 2026-09-06
-Actividad: Evening workout 🏋️ (WeightTraining)
-Distancia: 0.0 km
-Tiempo en movimiento: 112.57 min
-Velocidad media: 0.0 km/h
-Desnivel positivo: 0 m
 Frecuencia cardíaca media: Null bpm
 ------------------------------
