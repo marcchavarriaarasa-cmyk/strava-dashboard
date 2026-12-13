@@ -1,6 +1,14 @@
 RESUMEN DE ENTRENAMIENTOS RECIENTES (Contexto para IA)
 ====================================================
 
+Fecha: 2026-12-13
+Actividad: Media Maratón Sevilla 2026 (Run)
+Distancia: 21.51 km
+Tiempo en movimiento: 117.98 min
+Velocidad media: 10.9 km/h
+Desnivel positivo: 23.9 m
+Frecuencia cardíaca media: 162.7 bpm
+------------------------------
 Fecha: 2026-12-10
 Actividad: Cames (WeightTraining)
 Distancia: 0.0 km
@@ -391,13 +399,5 @@ Distancia: 12.35 km
 Tiempo en movimiento: 188.37 min
 Velocidad media: 3.93 km/h
 Desnivel positivo: 799.2 m
-Frecuencia cardíaca media: Null bpm
-------------------------------
-Fecha: 2026-09-08
-Actividad: Alcanar platja - Amposta (Ride)
-Distancia: 17.27 km
-Tiempo en movimiento: 44.4 min
-Velocidad media: 23.34 km/h
-Desnivel positivo: 32.6 m
 Frecuencia cardíaca media: Null bpm
 ------------------------------
