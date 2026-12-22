@@ -1,5 +1,15 @@
 [
   {
+    "name": "Afternoon workout 💪",
+    "sport_type": "WeightTraining",
+    "date": "2026-12-21",
+    "distance": 0,
+    "moving_time": 3904,
+    "elapsed_time": 3904,
+    "total_elevation_gain": 0,
+    "relative_effort": null
+  },
+  {
     "name": "Media Maratón Sevilla 2026",
     "sport_type": "Run",
     "date": "2026-12-13",

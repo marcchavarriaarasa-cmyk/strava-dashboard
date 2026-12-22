@@ -1,6 +1,14 @@
 RESUMEN DE ENTRENAMIENTOS RECIENTES (Contexto para IA)
 ====================================================
 
+Fecha: 2026-12-21
+Actividad: Afternoon workout 💪 (WeightTraining)
+Distancia: 0.0 km
+Tiempo en movimiento: 65.07 min
+Velocidad media: 0.0 km/h
+Desnivel positivo: 0 m
+Frecuencia cardíaca media: Null bpm
+------------------------------
 Fecha: 2026-12-13
 Actividad: Media Maratón Sevilla 2026 (Run)
 Distancia: 21.51 km
@@ -391,13 +399,5 @@ Distancia: 0.0 km
 Tiempo en movimiento: 65.2 min
 Velocidad media: 0.0 km/h
 Desnivel positivo: 0 m
-Frecuencia cardíaca media: Null bpm
-------------------------------
-Fecha: 2026-09-10
-Actividad: Torreta - Foradada nocturna (Hike)
-Distancia: 12.35 km
-Tiempo en movimiento: 188.37 min
-Velocidad media: 3.93 km/h
-Desnivel positivo: 799.2 m
 Frecuencia cardíaca media: Null bpm
 ------------------------------
