@@ -1,6 +1,14 @@
 RESUMEN DE ENTRENAMIENTOS RECIENTES (Contexto para IA)
 ====================================================
 
+Fecha: 2026-12-22
+Actividad: Easy Run per Amposta (Run)
+Distancia: 5.41 km
+Tiempo en movimiento: 33.28 min
+Velocidad media: 9.76 km/h
+Desnivel positivo: 28.5 m
+Frecuencia cardíaca media: Null bpm
+------------------------------
 Fecha: 2026-12-21
 Actividad: Afternoon workout 💪 (WeightTraining)
 Distancia: 0.0 km
@@ -389,14 +397,6 @@ Fecha: 2026-09-13
 Actividad: Evening workout 🏋️ (WeightTraining)
 Distancia: 0.0 km
 Tiempo en movimiento: 90.5 min
-Velocidad media: 0.0 km/h
-Desnivel positivo: 0 m
-Frecuencia cardíaca media: Null bpm
-------------------------------
-Fecha: 2026-09-12
-Actividad: Evening workout 🏋️ (WeightTraining)
-Distancia: 0.0 km
-Tiempo en movimiento: 65.2 min
 Velocidad media: 0.0 km/h
 Desnivel positivo: 0 m
 Frecuencia cardíaca media: Null bpm

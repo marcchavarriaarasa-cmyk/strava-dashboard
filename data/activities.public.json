@@ -1,5 +1,17 @@
 [
   {
+    "name": "Easy Run per Amposta",
+    "sport_type": "Run",
+    "date": "2026-12-22",
+    "distance": 5413.2,
+    "moving_time": 1997,
+    "elapsed_time": 2465,
+    "total_elevation_gain": 28.5,
+    "relative_effort": 22.0,
+    "gear_name": "HOKA Bondi 9",
+    "gear_type": "Zapatillas"
+  },
+  {
     "name": "Afternoon workout 💪",
     "sport_type": "WeightTraining",
     "date": "2026-12-21",
