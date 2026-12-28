@@ -1,6 +1,22 @@
 RESUMEN DE ENTRENAMIENTOS RECIENTES (Contexto para IA)
 ====================================================
 
+Fecha: 2026-12-27
+Actividad: Correr pel polígono en macusina (Run)
+Distancia: 1.69 km
+Tiempo en movimiento: 12.18 min
+Velocidad media: 8.3 km/h
+Desnivel positivo: 13.9 m
+Frecuencia cardíaca media: Null bpm
+------------------------------
+Fecha: 2026-12-27
+Actividad: Cames (WeightTraining)
+Distancia: 0.0 km
+Tiempo en movimiento: 97.47 min
+Velocidad media: 0.0 km/h
+Desnivel positivo: 0 m
+Frecuencia cardíaca media: Null bpm
+------------------------------
 Fecha: 2026-12-22
 Actividad: Easy Run per Amposta (Run)
 Distancia: 5.41 km
@@ -384,20 +400,4 @@ Tiempo en movimiento: 43.27 min
 Velocidad media: 8.46 km/h
 Desnivel positivo: 2.5 m
 Frecuencia cardíaca media: 122.7 bpm
-------------------------------
-Fecha: 2026-09-18
-Actividad: Evening workout 🏋️ (WeightTraining)
-Distancia: 0.0 km
-Tiempo en movimiento: 92.18 min
-Velocidad media: 0.0 km/h
-Desnivel positivo: 0 m
-Frecuencia cardíaca media: Null bpm
-------------------------------
-Fecha: 2026-09-13
-Actividad: Evening workout 🏋️ (WeightTraining)
-Distancia: 0.0 km
-Tiempo en movimiento: 90.5 min
-Velocidad media: 0.0 km/h
-Desnivel positivo: 0 m
-Frecuencia cardíaca media: Null bpm
 ------------------------------
