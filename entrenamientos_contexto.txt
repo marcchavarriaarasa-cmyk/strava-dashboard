@@ -1,6 +1,14 @@
 RESUMEN DE ENTRENAMIENTOS RECIENTES (Contexto para IA)
 ====================================================
 
+Fecha: 2026-12-30
+Actividad: Intent de correr fallit per Kang (Run)
+Distancia: 4.22 km
+Tiempo en movimiento: 37.13 min
+Velocidad media: 6.82 km/h
+Desnivel positivo: 17.3 m
+Frecuencia cardíaca media: Null bpm
+------------------------------
 Fecha: 2026-12-27
 Actividad: Correr pel polígono en macusina (Run)
 Distancia: 1.69 km
@@ -392,12 +400,4 @@ Tiempo en movimiento: 83.72 min
 Velocidad media: 0.0 km/h
 Desnivel positivo: 0 m
 Frecuencia cardíaca media: Null bpm
-------------------------------
-Fecha: 2026-09-20
-Actividad: Vua Verda Riu w/Kevin (Run)
-Distancia: 6.1 km
-Tiempo en movimiento: 43.27 min
-Velocidad media: 8.46 km/h
-Desnivel positivo: 2.5 m
-Frecuencia cardíaca media: 122.7 bpm
 ------------------------------
