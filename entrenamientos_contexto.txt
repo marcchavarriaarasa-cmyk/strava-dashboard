@@ -1,6 +1,14 @@
 RESUMEN DE ENTRENAMIENTOS RECIENTES (Contexto para IA)
 ====================================================
 
+Fecha: 2026-12-31
+Actividad: Cursa San Silvestre 2026 (Run)
+Distancia: 3.08 km
+Tiempo en movimiento: 12.02 min
+Velocidad media: 15.15 km/h
+Desnivel positivo: 12.5 m
+Frecuencia cardíaca media: Null bpm
+------------------------------
 Fecha: 2026-12-30
 Actividad: Intent de correr fallit per Kang (Run)
 Distancia: 4.22 km
@@ -389,14 +397,6 @@ Fecha: 2026-09-22
 Actividad: Afternoon workout 💪 (WeightTraining)
 Distancia: 0.0 km
 Tiempo en movimiento: 33.52 min
-Velocidad media: 0.0 km/h
-Desnivel positivo: 0 m
-Frecuencia cardíaca media: Null bpm
-------------------------------
-Fecha: 2026-09-20
-Actividad: Afternoon workout 💪 (WeightTraining)
-Distancia: 0.0 km
-Tiempo en movimiento: 83.72 min
 Velocidad media: 0.0 km/h
 Desnivel positivo: 0 m
 Frecuencia cardíaca media: Null bpm
